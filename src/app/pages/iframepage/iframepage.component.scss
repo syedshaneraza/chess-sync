@@ -1,0 +1,31 @@
+// :host {
+//     display: flex;
+//     justify-content: center;
+//     align-items: center;
+//     width: 100%;
+//     height: 100%;
+//     overflow: hidden;
+//     margin: 0;
+//     padding: 0;
+// }
+:host ::ng-deep .flipped-board {
+  transform: rotate(180deg);
+}
+
+:host ::ng-deep .flipped-board .piece {
+  transform: rotate(180deg);
+}
+
+.board-wrapper {
+  position: relative;
+}
+
+.board-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0); // transparent but blocks clicks
+}

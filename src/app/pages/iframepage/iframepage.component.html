@@ -1,0 +1,14 @@
+<div class="board-wrapper">
+  <ngx-chess-board
+    #board
+    [size]="400"
+    [ngClass]="{ 'flipped-board': isPlayerTwo }"
+  ></ngx-chess-board>
+
+  <div *ngIf="isDisabled" class="board-overlay"></div>
+
+  <div *ngIf="gameOver" class="game-over-banner">
+    <p>{{ winnerMessage }}</p>
+    <button (click)="resetGame()">Create New Game</button>
+  </div>
+</div>
